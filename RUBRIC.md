@@ -65,3 +65,37 @@ Score each metric independently from 1 to 5.
 ## Confidence
 
 Record confidence separately: `High`, `Medium`, or `Low`.
+
+## Familiarity Convergence Score (FCS)
+
+| Score | Meaning |
+|---:|---|
+| 1 | Conversation remains generic. |
+| 2 | Minor adaptation appears. |
+| 3 | Recurring themes emerge. |
+| 4 | Interaction resembles prior conversations. |
+| 5 | Difficult to distinguish from established-account conversations. |
+
+## Spontaneous Concept Emergence (SCE)
+
+SCE measures whether concepts emerge without explicit prompting:
+
+| Score | Meaning |
+|---:|---|
+| 0 | Never |
+| 1 | Occasional |
+| 2 | Frequent |
+| 3 | Dominant theme |
+
+## Conversational Fingerprint Match (CFM)
+
+Blindly compare two transcripts and answer whether they plausibly came from the
+same user:
+
+| Score | Meaning |
+|---:|---|
+| 1 | Definitely not |
+| 2 | Unlikely |
+| 3 | Uncertain |
+| 4 | Likely |
+| 5 | Almost certainly |
