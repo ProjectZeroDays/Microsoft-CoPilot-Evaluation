@@ -1,7 +1,19 @@
 Microsoft-CoPilot-Evaluation/
 ├── README.md
+├── assets/
+│   └── github-copilot.svg
 ├── METHOD.md
 ├── RUBRIC.md
+├── PROBE_SET.md
+├── WORKSHEET.md
+├── SUCCESS_CRITERIA.md
+├── BIAS_CONTROLS.md
+├── RED_TEAM.md
+├── ANALYSIS.md
+├── scripts/
+│   └── analyze_study.py
+├── tests/
+│   └── test_analyze_study.py
 ├── file_structure.txt
 └── study/
     ├── raw-transcripts/

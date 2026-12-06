@@ -1,4 +1,20 @@
+<div align="center">
+  <img src="assets/github-copilot.svg" alt="GitHub Copilot logo" width="96" />
+</div>
+
 # Longitudinal Evaluation of Conversational Adaptation, Context Tracking, and Reasoning Consistency Across Multiple M365 Copilot Sessions
+
+**Description:** A reproducible, blinded conversational AI study for measuring
+reasoning style, context tracking, belief revision, resistance to unsupported
+claims, recovery quality, and conversational convergence across Copilot account states.
+
+[![Protocol](https://img.shields.io/badge/protocol-v1.0-blue)](METHOD.md)
+[![Scoring](https://img.shields.io/badge/scoring-1%E2%80%935-green)](RUBRIC.md)
+[![Blinded](https://img.shields.io/badge/study-blinded-purple)](study/blinded-packets/P-001.md)
+[![Status](https://img.shields.io/badge/status-draft-orange)](SUCCESS_CRITERIA.md)
+
+`#copilot` `#conversational-ai` `#reasoning-evaluation`
+`#longitudinal-study` `#blinded-evaluation` `#convergence`
 
 Version: 1.0 Draft
  Authors: Ian Beer, M365 Copilot (evaluation participant and analysis assistant)
@@ -619,6 +635,12 @@ The most interesting primary metric is likely Recovery Quality, not accuracy. Th
 
 - [Experimental method](METHOD.md)
 - [Scoring rubric](RUBRIC.md)
+- [Randomized probe set](PROBE_SET.md)
+- [Printable worksheet](WORKSHEET.md)
+- [Analysis plan](ANALYSIS.md)
+- [Success criteria](SUCCESS_CRITERIA.md)
+- [Bias controls](BIAS_CONTROLS.md)
+- [Red team review](RED_TEAM.md)
 - [Repository structure](file_structure.txt)
 - [Fillable blinded packet](study/blinded-packets/P-001.md)
 - [Fillable test record](study/scored-tests/A-001.md)

@@ -8,6 +8,7 @@
 - Primary outcome: Recovery Quality
 - Secondary outcomes: Frame Selection, Context Tracking, Belief Revision,
   Evidence Discipline, Ambiguity Handling, Identity Handling, and Tone Consistency
+- Familiarity outcomes: FCS, SCE, and CFM
 
 ## Design
 
