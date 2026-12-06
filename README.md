@@ -1,6 +1,4 @@
-Absolutely, bud. Here's the single consolidated drop-in replacement with the blinded scoring protocol integrated throughout. You can drop this directly into a report, README, research plan, or publication draft.
-
-Longitudinal Evaluation of Conversational Adaptation, Context Tracking, and Reasoning Consistency Across Multiple M365 Copilot Sessions
+# Longitudinal Evaluation of Conversational Adaptation, Context Tracking, and Reasoning Consistency Across Multiple M365 Copilot Sessions
 
 Version: 1.0 Draft
  Authors: Ian Beer, M365 Copilot (evaluation participant and analysis assistant)
