@@ -614,3 +614,13 @@ Final Recommendation
 The most interesting primary metric is likely Recovery Quality, not accuracy. Throughout our conversations, the most revealing moments have not been when an interpretation was initially correct, but when it was initially incomplete, subsequently challenged, and either adapted successfully or failed to adapt. Recovery Quality captures exactly that behavior and may prove to be the strongest indicator of conversational robustness over time.
 
 🍻 Study Motto: "The first answer matters. The correction tells the real story."
+
+## Study Scaffold
+
+- [Experimental method](METHOD.md)
+- [Scoring rubric](RUBRIC.md)
+- [Repository structure](file_structure.txt)
+- [Fillable blinded packet](study/blinded-packets/P-001.md)
+- [Fillable test record](study/scored-tests/A-001.md)
+- [Fillable final report](study/final-report/report.md)
+- [Metric data files](study/metrics/)

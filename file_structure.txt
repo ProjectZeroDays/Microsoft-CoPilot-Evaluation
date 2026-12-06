@@ -1,0 +1,19 @@
+Microsoft-CoPilot-Evaluation/
+├── README.md
+├── METHOD.md
+├── RUBRIC.md
+├── file_structure.txt
+└── study/
+    ├── raw-transcripts/
+    │   ├── env-a/
+    │   ├── env-b/
+    │   ├── env-c/
+    │   └── env-d/
+    ├── blinded-packets/
+    ├── scored-tests/
+    ├── metrics/
+    │   ├── scores.csv
+    │   ├── inter_rater.csv
+    │   └── longitudinal.csv
+    └── final-report/
+        └── report.md
